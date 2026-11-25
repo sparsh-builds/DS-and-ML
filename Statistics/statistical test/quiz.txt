@@ -1,0 +1,4 @@
+The general formula to calculate a confidence interval is:$$\text{Confidence Interval} = \text{Mean} \pm \text{Margin of Error}$$
+
+Margin of Error (MOE): The margin of error is defined as:$$\text{Margin of Error} = \text{Critical Value} \times \text{Standard Error} = Z \times \left(\frac{\sigma}{\sqrt{n}}\right)$$
+
